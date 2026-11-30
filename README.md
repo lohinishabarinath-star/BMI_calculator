@@ -649,7 +649,7 @@ select:focus {
 ## OUTPUT
 ![alt text](screenshots/output1.png)
 
-![alt text](screenshots/output1.png)
+![alt text](screenshots/output2.png)
 
 ![alt text](screenshots/output3.png)
 
